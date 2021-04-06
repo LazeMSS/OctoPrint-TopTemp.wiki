@@ -11,7 +11,10 @@ Now connect the 3 wires like this:
 
 ➕ : connect to the 3v power on the rpi (physical pin 1 or physical pin 17, https://pinout.xyz/pinout/3v3_power)  
 ➖ : connect to ground on the rpi (there are several ground pins, https://pinout.xyz/pinout/ground)  
-**out** : connect to any GPIO pin – in this guide we use GPIO pin 14 (https://pinout.xyz/pinout/wiringpi)
+**data** : connect to any GPIO pin – in this guide we use GPIO pin 14 (https://pinout.xyz/pinout/wiringpi).
+
+Notice the data pin might be named different things like signal, s, data, out. And ➖ can be named ground, gnd. ➕ can be labelled as Vdd.
+![image](https://user-images.githubusercontent.com/69049371/113757263-b366db00-9712-11eb-9d44-7187982ad552.png)
 
 For pin layout in general look here: https://pinout.xyz/
 
@@ -64,6 +67,8 @@ If not then try running:
 # OctoPrint setup / Top Temp
 Open OctoPrint userinterface and select the power symbol and select "Restart OctoPrint"
 
+![image](https://user-images.githubusercontent.com/69049371/113755331-7d285c00-9710-11eb-959a-a6aae592048e.png)
+
 When restarted go into Settings (wrench symbol) and select "Top Temp" under Plugins and select "Custom" dropdown and select "Add new".  
 To the right of "Command" input there should be a dropdown named "Predefined".  
 Click on it and look for one or more items starting with "DS18B20 sensor" - click one.  
@@ -71,8 +76,8 @@ Press "Test" and confirm its working.
 
 If there is no "DS18B20 sensor" in the predefined list check the above guide again
 
-#Sources/links:
-https://www.waveshare.com/wiki/Raspberry_Pi_Tutorial_Series:_1-Wire_DS18B20_Sensor
-https://blog.robertelder.org/ds18b20-raspberry-pi-setup-pullup/
-https://pinout.xyz/pinout/3v3_power
+# Sources/links:
+* https://www.waveshare.com/wiki/Raspberry_Pi_Tutorial_Series:_1-Wire_DS18B20_Sensor  
+* https://blog.robertelder.org/ds18b20-raspberry-pi-setup-pullup/
+* https://pinout.xyz/pinout/3v3_power
 
