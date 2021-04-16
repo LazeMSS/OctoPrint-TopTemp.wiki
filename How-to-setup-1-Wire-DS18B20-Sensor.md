@@ -1,6 +1,6 @@
 To use a 1-Wire DS18B20 Sensor as temperature sensor you need to connect the sensor and configure a couple of things on your raspberry pi.
 
-Besides this article this might also be a usefull read: https://github.com/LazeMSS/OctoPrint-TopTemp/issues/28
+Besides this article this might also be a usefull read: https://github.com/LazeMSS/OctoPrint-TopTemp/issues/28#issuecomment-817287861
 
 # Sensor model
 The sensor can either be bought as a pcb mounted sensor or "clean". I recommend buying a mounted one as it makes the wiring a lot easier. 
