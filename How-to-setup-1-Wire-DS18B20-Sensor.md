@@ -27,7 +27,7 @@ In order to use the sensor on your raspberry pi there are a couple of things tha
 ## Connect to the RPI
 First connect to your RPI using SSH by putty/powershell or whatever you use to connect to your rpi (see https://www.raspberrypi.org/documentation/remote-access/ssh/ - chapter 4. Set up your client)
 
-### Easy guide:
+### Normal guide
 If you don’t have anything else connected to the pins then you can use this easy guide - it should work and if not then try the "Normal guide"
 
 Run: `sudo raspi-config`
@@ -36,7 +36,7 @@ and goto the menu: "Advanced Option > 1-Wire" and select "Yes"
 
 then save and exit, and reboot. If asked to reboot just say yes or run `sudo reboot now`
 
-### Normal guide
+### Expert guide
 Run:
 `sudo nano /boot/config.txt`
 
